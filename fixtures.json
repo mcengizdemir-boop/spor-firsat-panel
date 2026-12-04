@@ -16,7 +16,7 @@
     "with_verified_injuries": 0,
     "with_independently_validated_predictions": 0
   },
-  "generated_at": "2026-12-04T12:09:44.838743+03:00",
+  "generated_at": "2026-12-04T22:41:43.311100+03:00",
   "source": "OpenLigaDB",
   "scope": "German leagues 1-3; no odds or model predictions",
   "matches": [
@@ -29,7 +29,7 @@
       "away_id": 177,
       "home": "DSC Arminia Bielefeld",
       "away": "Dynamo Dresden",
-      "status": "Planlandı",
+      "status": "Tamamlandı",
       "source": "OpenLigaDB",
       "home_form": {
         "results": [
@@ -97,7 +97,7 @@
       "away_id": 36,
       "home": "Energie Cottbus",
       "away": "VfL Osnabrück",
-      "status": "Planlandı",
+      "status": "Tamamlandı",
       "source": "OpenLigaDB",
       "home_form": {
         "results": [
