@@ -16,7 +16,7 @@
     "with_verified_injuries": 0,
     "with_independently_validated_predictions": 0
   },
-  "generated_at": "2026-12-12T00:54:24.695828+03:00",
+  "generated_at": "2026-12-12T23:40:52.782741+03:00",
   "source": "OpenLigaDB",
   "scope": "German leagues 1-3; no odds or model predictions",
   "matches": [
@@ -29,7 +29,7 @@
       "away_id": 118,
       "home": "Hertha BSC",
       "away": "SV Darmstadt 98",
-      "status": "Planlandı",
+      "status": "Tamamlandı",
       "source": "OpenLigaDB",
       "home_form": {
         "results": [
@@ -97,7 +97,7 @@
       "away_id": 55,
       "home": "Holstein Kiel",
       "away": "Hannover 96",
-      "status": "Planlandı",
+      "status": "Tamamlandı",
       "source": "OpenLigaDB",
       "home_form": {
         "results": [
@@ -165,7 +165,7 @@
       "away_id": 105,
       "home": "Eintracht Braunschweig",
       "away": "Karlsruher SC",
-      "status": "Planlandı",
+      "status": "Tamamlandı",
       "source": "OpenLigaDB",
       "home_form": {
         "results": [
@@ -233,7 +233,7 @@
       "away_id": 107,
       "home": "Rot-Weiss Essen",
       "away": "MSV Duisburg",
-      "status": "Planlandı",
+      "status": "Tamamlandı",
       "source": "OpenLigaDB",
       "home_form": {
         "results": [
@@ -301,7 +301,7 @@
       "away_id": 184,
       "home": "SV Wehen Wiesbaden",
       "away": "VfB Stuttgart II",
-      "status": "Planlandı",
+      "status": "Tamamlandı",
       "source": "OpenLigaDB",
       "home_form": {
         "results": [
@@ -369,7 +369,7 @@
       "away_id": 181,
       "home": "SV Waldhof Mannheim",
       "away": "Jahn Regensburg",
-      "status": "Planlandı",
+      "status": "Tamamlandı",
       "source": "OpenLigaDB",
       "home_form": {
         "results": [
@@ -437,7 +437,7 @@
       "away_id": 398,
       "home": "1. FC Saarbrücken",
       "away": "Würzburger Kickers",
-      "status": "Planlandı",
+      "status": "Tamamlandı",
       "source": "OpenLigaDB",
       "home_form": {
         "results": [
@@ -505,7 +505,7 @@
       "away_id": 2396,
       "home": "TSV Havelse",
       "away": "TSG 1899 Hoffenheim II",
-      "status": "Planlandı",
+      "status": "Tamamlandı",
       "source": "OpenLigaDB",
       "home_form": {
         "results": [
@@ -573,7 +573,7 @@
       "away_id": 95,
       "home": "Borussia Dortmund",
       "away": "FC Augsburg",
-      "status": "Planlandı",
+      "status": "Tamamlandı",
       "source": "OpenLigaDB",
       "home_form": {
         "results": [
@@ -641,7 +641,7 @@
       "away_id": 80,
       "home": "VfB Stuttgart",
       "away": "1. FC Union Berlin",
-      "status": "Planlandı",
+      "status": "Tamamlandı",
       "source": "OpenLigaDB",
       "home_form": {
         "results": [
@@ -709,7 +709,7 @@
       "away_id": 1635,
       "home": "1. FC Köln",
       "away": "RB Leipzig",
-      "status": "Planlandı",
+      "status": "Tamamlandı",
       "source": "OpenLigaDB",
       "home_form": {
         "results": [
@@ -777,7 +777,7 @@
       "away_id": 198,
       "home": "SC Paderborn 07",
       "away": "SV 07 Elversberg",
-      "status": "Planlandı",
+      "status": "Tamamlandı",
       "source": "OpenLigaDB",
       "home_form": {
         "results": [
@@ -845,7 +845,7 @@
       "away_id": 599,
       "home": "Preußen Münster",
       "away": "SV Meppen",
-      "status": "Planlandı",
+      "status": "Tamamlandı",
       "source": "OpenLigaDB",
       "home_form": {
         "results": [
@@ -913,7 +913,7 @@
       "away_id": 91,
       "home": "Borussia Mönchengladbach",
       "away": "Eintracht Frankfurt",
-      "status": "Planlandı",
+      "status": "Tamamlandı",
       "source": "OpenLigaDB",
       "home_form": {
         "results": [
