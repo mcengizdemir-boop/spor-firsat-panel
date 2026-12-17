@@ -1,6 +1,6 @@
 {
   "coverage": {
-    "fixtures": 4,
+    "fixtures": 19,
     "provider_requests": 6,
     "provider_successes": 6,
     "provider_failures": 0,
@@ -9,14 +9,14 @@
       "3. Liga",
       "Bundesliga"
     ],
-    "with_five_match_form": 4,
-    "with_five_match_venue_form": 4,
-    "with_team_strength": 4,
+    "with_five_match_form": 19,
+    "with_five_match_venue_form": 19,
+    "with_team_strength": 19,
     "with_verified_odds": 0,
     "with_verified_injuries": 0,
     "with_independently_validated_predictions": 0
   },
-  "generated_at": "2026-12-17T14:38:04.994098+03:00",
+  "generated_at": "2026-12-18T00:10:50.492469+03:00",
   "source": "OpenLigaDB",
   "scope": "German leagues 1-3; no odds or model predictions",
   "matches": [
@@ -288,6 +288,1026 @@
       "away_strength": {
         "points_per_game": 1.09,
         "matches": 47,
+        "metric": "league points per game; not a win probability",
+        "source": "OpenLigaDB completed matches"
+      }
+    },
+    {
+      "id": 83752,
+      "kickoff": "2026-12-19T15:00:00+03:00",
+      "league": "2. Bundesliga",
+      "league_id": "bl2",
+      "home_id": 131,
+      "away_id": 83,
+      "home": "VfL Wolfsburg",
+      "away": "DSC Arminia Bielefeld",
+      "status": "Planlandı",
+      "source": "OpenLigaDB",
+      "home_form": {
+        "results": [
+          "G",
+          "M",
+          "B",
+          "G",
+          "M"
+        ],
+        "samples": 5,
+        "sufficient": true
+      },
+      "home_venue_form": {
+        "location": "home",
+        "sample_size": 5,
+        "wins": 4,
+        "draws": 0,
+        "losses": 1,
+        "goals_for": 13,
+        "goals_against": 5,
+        "sufficient": true,
+        "source": "OpenLigaDB completed league matches"
+      },
+      "away_form": {
+        "results": [
+          "B",
+          "B",
+          "B",
+          "M",
+          "G"
+        ],
+        "samples": 5,
+        "sufficient": true
+      },
+      "away_venue_form": {
+        "location": "away",
+        "sample_size": 5,
+        "wins": 2,
+        "draws": 1,
+        "losses": 2,
+        "goals_for": 4,
+        "goals_against": 4,
+        "sufficient": true,
+        "source": "OpenLigaDB completed league matches"
+      },
+      "home_strength": {
+        "points_per_game": 1.73,
+        "matches": 15,
+        "metric": "league points per game; not a win probability",
+        "source": "OpenLigaDB completed matches"
+      },
+      "away_strength": {
+        "points_per_game": 1.2,
+        "matches": 49,
+        "metric": "league points per game; not a win probability",
+        "source": "OpenLigaDB completed matches"
+      }
+    },
+    {
+      "id": 83753,
+      "kickoff": "2026-12-19T15:00:00+03:00",
+      "league": "2. Bundesliga",
+      "league_id": "bl2",
+      "home_id": 98,
+      "away_id": 54,
+      "home": "FC St. Pauli",
+      "away": "Hertha BSC",
+      "status": "Planlandı",
+      "source": "OpenLigaDB",
+      "home_form": {
+        "results": [
+          "B",
+          "G",
+          "M",
+          "G",
+          "M"
+        ],
+        "samples": 5,
+        "sufficient": true
+      },
+      "home_venue_form": {
+        "location": "home",
+        "sample_size": 5,
+        "wins": 4,
+        "draws": 0,
+        "losses": 1,
+        "goals_for": 8,
+        "goals_against": 4,
+        "sufficient": true,
+        "source": "OpenLigaDB completed league matches"
+      },
+      "away_form": {
+        "results": [
+          "B",
+          "B",
+          "G",
+          "G",
+          "G"
+        ],
+        "samples": 5,
+        "sufficient": true
+      },
+      "away_venue_form": {
+        "location": "away",
+        "sample_size": 5,
+        "wins": 3,
+        "draws": 2,
+        "losses": 0,
+        "goals_for": 12,
+        "goals_against": 4,
+        "sufficient": true,
+        "source": "OpenLigaDB completed league matches"
+      },
+      "home_strength": {
+        "points_per_game": 1.27,
+        "matches": 15,
+        "metric": "league points per game; not a win probability",
+        "source": "OpenLigaDB completed matches"
+      },
+      "away_strength": {
+        "points_per_game": 1.84,
+        "matches": 49,
+        "metric": "league points per game; not a win probability",
+        "source": "OpenLigaDB completed matches"
+      }
+    },
+    {
+      "id": 83765,
+      "kickoff": "2026-12-19T15:00:00+03:00",
+      "league": "2. Bundesliga",
+      "league_id": "bl2",
+      "home_id": 105,
+      "away_id": 177,
+      "home": "Karlsruher SC",
+      "away": "Dynamo Dresden",
+      "status": "Planlandı",
+      "source": "OpenLigaDB",
+      "home_form": {
+        "results": [
+          "M",
+          "M",
+          "M",
+          "B",
+          "M"
+        ],
+        "samples": 5,
+        "sufficient": true
+      },
+      "home_venue_form": {
+        "location": "home",
+        "sample_size": 5,
+        "wins": 2,
+        "draws": 1,
+        "losses": 2,
+        "goals_for": 6,
+        "goals_against": 3,
+        "sufficient": true,
+        "source": "OpenLigaDB completed league matches"
+      },
+      "away_form": {
+        "results": [
+          "G",
+          "B",
+          "G",
+          "B",
+          "G"
+        ],
+        "samples": 5,
+        "sufficient": true
+      },
+      "away_venue_form": {
+        "location": "away",
+        "sample_size": 5,
+        "wins": 0,
+        "draws": 3,
+        "losses": 2,
+        "goals_for": 4,
+        "goals_against": 8,
+        "sufficient": true,
+        "source": "OpenLigaDB completed league matches"
+      },
+      "home_strength": {
+        "points_per_game": 1.14,
+        "matches": 49,
+        "metric": "league points per game; not a win probability",
+        "source": "OpenLigaDB completed matches"
+      },
+      "away_strength": {
+        "points_per_game": 1.22,
+        "matches": 49,
+        "metric": "league points per game; not a win probability",
+        "source": "OpenLigaDB completed matches"
+      }
+    },
+    {
+      "id": 84915,
+      "kickoff": "2026-12-19T16:00:00+03:00",
+      "league": "3. Liga",
+      "league_id": "bl3",
+      "home_id": 2396,
+      "away_id": 174,
+      "home": "TSG 1899 Hoffenheim II",
+      "away": "SV Wehen Wiesbaden",
+      "status": "Planlandı",
+      "source": "OpenLigaDB",
+      "home_form": {
+        "results": [
+          "M",
+          "G",
+          "M",
+          "G",
+          "G"
+        ],
+        "samples": 5,
+        "sufficient": true
+      },
+      "home_venue_form": {
+        "location": "home",
+        "sample_size": 5,
+        "wins": 4,
+        "draws": 0,
+        "losses": 1,
+        "goals_for": 9,
+        "goals_against": 3,
+        "sufficient": true,
+        "source": "OpenLigaDB completed league matches"
+      },
+      "away_form": {
+        "results": [
+          "G",
+          "B",
+          "B",
+          "M",
+          "G"
+        ],
+        "samples": 5,
+        "sufficient": true
+      },
+      "away_venue_form": {
+        "location": "away",
+        "sample_size": 5,
+        "wins": 2,
+        "draws": 2,
+        "losses": 1,
+        "goals_for": 9,
+        "goals_against": 5,
+        "sufficient": true,
+        "source": "OpenLigaDB completed league matches"
+      },
+      "home_strength": {
+        "points_per_game": 1.24,
+        "matches": 55,
+        "metric": "league points per game; not a win probability",
+        "source": "OpenLigaDB completed matches"
+      },
+      "away_strength": {
+        "points_per_game": 1.44,
+        "matches": 55,
+        "metric": "league points per game; not a win probability",
+        "source": "OpenLigaDB completed matches"
+      }
+    },
+    {
+      "id": 84917,
+      "kickoff": "2026-12-19T16:00:00+03:00",
+      "league": "3. Liga",
+      "league_id": "bl3",
+      "home_id": 107,
+      "away_id": 23,
+      "home": "MSV Duisburg",
+      "away": "Alemannia Aachen",
+      "status": "Planlandı",
+      "source": "OpenLigaDB",
+      "home_form": {
+        "results": [
+          "M",
+          "G",
+          "G",
+          "G",
+          "G"
+        ],
+        "samples": 5,
+        "sufficient": true
+      },
+      "home_venue_form": {
+        "location": "home",
+        "sample_size": 5,
+        "wins": 3,
+        "draws": 2,
+        "losses": 0,
+        "goals_for": 12,
+        "goals_against": 7,
+        "sufficient": true,
+        "source": "OpenLigaDB completed league matches"
+      },
+      "away_form": {
+        "results": [
+          "G",
+          "G",
+          "G",
+          "G",
+          "M"
+        ],
+        "samples": 5,
+        "sufficient": true
+      },
+      "away_venue_form": {
+        "location": "away",
+        "sample_size": 5,
+        "wins": 3,
+        "draws": 0,
+        "losses": 2,
+        "goals_for": 4,
+        "goals_against": 5,
+        "sufficient": true,
+        "source": "OpenLigaDB completed league matches"
+      },
+      "home_strength": {
+        "points_per_game": 1.93,
+        "matches": 55,
+        "metric": "league points per game; not a win probability",
+        "source": "OpenLigaDB completed matches"
+      },
+      "away_strength": {
+        "points_per_game": 1.75,
+        "matches": 55,
+        "metric": "league points per game; not a win probability",
+        "source": "OpenLigaDB completed matches"
+      }
+    },
+    {
+      "id": 84918,
+      "kickoff": "2026-12-19T16:00:00+03:00",
+      "league": "3. Liga",
+      "league_id": "bl3",
+      "home_id": 102,
+      "away_id": 188,
+      "home": "Hansa Rostock",
+      "away": "Preußen Münster",
+      "status": "Planlandı",
+      "source": "OpenLigaDB",
+      "home_form": {
+        "results": [
+          "B",
+          "G",
+          "G",
+          "M",
+          "G"
+        ],
+        "samples": 5,
+        "sufficient": true
+      },
+      "home_venue_form": {
+        "location": "home",
+        "sample_size": 5,
+        "wins": 2,
+        "draws": 2,
+        "losses": 1,
+        "goals_for": 7,
+        "goals_against": 4,
+        "sufficient": true,
+        "source": "OpenLigaDB completed league matches"
+      },
+      "away_form": {
+        "results": [
+          "G",
+          "B",
+          "B",
+          "M",
+          "M"
+        ],
+        "samples": 5,
+        "sufficient": true
+      },
+      "away_venue_form": {
+        "location": "away",
+        "sample_size": 5,
+        "wins": 0,
+        "draws": 1,
+        "losses": 4,
+        "goals_for": 4,
+        "goals_against": 12,
+        "sufficient": true,
+        "source": "OpenLigaDB completed league matches"
+      },
+      "home_strength": {
+        "points_per_game": 1.69,
+        "matches": 55,
+        "metric": "league points per game; not a win probability",
+        "source": "OpenLigaDB completed matches"
+      },
+      "away_strength": {
+        "points_per_game": 1.18,
+        "matches": 17,
+        "metric": "league points per game; not a win probability",
+        "source": "OpenLigaDB completed matches"
+      }
+    },
+    {
+      "id": 84921,
+      "kickoff": "2026-12-19T16:00:00+03:00",
+      "league": "3. Liga",
+      "league_id": "bl3",
+      "home_id": 181,
+      "away_id": 1718,
+      "home": "Jahn Regensburg",
+      "away": "Fortuna Köln",
+      "status": "Planlandı",
+      "source": "OpenLigaDB",
+      "home_form": {
+        "results": [
+          "M",
+          "B",
+          "B",
+          "G",
+          "M"
+        ],
+        "samples": 5,
+        "sufficient": true
+      },
+      "home_venue_form": {
+        "location": "home",
+        "sample_size": 5,
+        "wins": 3,
+        "draws": 2,
+        "losses": 0,
+        "goals_for": 10,
+        "goals_against": 3,
+        "sufficient": true,
+        "source": "OpenLigaDB completed league matches"
+      },
+      "away_form": {
+        "results": [
+          "M",
+          "M",
+          "M",
+          "G",
+          "M"
+        ],
+        "samples": 5,
+        "sufficient": true
+      },
+      "away_venue_form": {
+        "location": "away",
+        "sample_size": 5,
+        "wins": 0,
+        "draws": 0,
+        "losses": 5,
+        "goals_for": 2,
+        "goals_against": 11,
+        "sufficient": true,
+        "source": "OpenLigaDB completed league matches"
+      },
+      "home_strength": {
+        "points_per_game": 1.22,
+        "matches": 55,
+        "metric": "league points per game; not a win probability",
+        "source": "OpenLigaDB completed matches"
+      },
+      "away_strength": {
+        "points_per_game": 0.76,
+        "matches": 17,
+        "metric": "league points per game; not a win probability",
+        "source": "OpenLigaDB completed matches"
+      }
+    },
+    {
+      "id": 84924,
+      "kickoff": "2026-12-19T16:00:00+03:00",
+      "league": "3. Liga",
+      "league_id": "bl3",
+      "home_id": 398,
+      "away_id": 529,
+      "home": "Würzburger Kickers",
+      "away": "SG Sonnenhof Großaspach",
+      "status": "Planlandı",
+      "source": "OpenLigaDB",
+      "home_form": {
+        "results": [
+          "M",
+          "M",
+          "G",
+          "M",
+          "M"
+        ],
+        "samples": 5,
+        "sufficient": true
+      },
+      "home_venue_form": {
+        "location": "home",
+        "sample_size": 5,
+        "wins": 2,
+        "draws": 0,
+        "losses": 3,
+        "goals_for": 6,
+        "goals_against": 9,
+        "sufficient": true,
+        "source": "OpenLigaDB completed league matches"
+      },
+      "away_form": {
+        "results": [
+          "M",
+          "G",
+          "M",
+          "M",
+          "M"
+        ],
+        "samples": 5,
+        "sufficient": true
+      },
+      "away_venue_form": {
+        "location": "away",
+        "sample_size": 5,
+        "wins": 1,
+        "draws": 1,
+        "losses": 3,
+        "goals_for": 8,
+        "goals_against": 15,
+        "sufficient": true,
+        "source": "OpenLigaDB completed league matches"
+      },
+      "home_strength": {
+        "points_per_game": 1.0,
+        "matches": 17,
+        "metric": "league points per game; not a win probability",
+        "source": "OpenLigaDB completed matches"
+      },
+      "away_strength": {
+        "points_per_game": 0.88,
+        "matches": 17,
+        "metric": "league points per game; not a win probability",
+        "source": "OpenLigaDB completed matches"
+      }
+    },
+    {
+      "id": 83275,
+      "kickoff": "2026-12-19T17:30:00+03:00",
+      "league": "Bundesliga",
+      "league_id": "bl1",
+      "home_id": 6,
+      "away_id": 91,
+      "home": "Bayer 04 Leverkusen",
+      "away": "Eintracht Frankfurt",
+      "status": "Planlandı",
+      "source": "OpenLigaDB",
+      "home_form": {
+        "results": [
+          "G",
+          "G",
+          "G",
+          "G",
+          "G"
+        ],
+        "samples": 5,
+        "sufficient": true
+      },
+      "home_venue_form": {
+        "location": "home",
+        "sample_size": 5,
+        "wins": 4,
+        "draws": 0,
+        "losses": 1,
+        "goals_for": 13,
+        "goals_against": 6,
+        "sufficient": true,
+        "source": "OpenLigaDB completed league matches"
+      },
+      "away_form": {
+        "results": [
+          "B",
+          "G",
+          "B",
+          "G",
+          "B"
+        ],
+        "samples": 5,
+        "sufficient": true
+      },
+      "away_venue_form": {
+        "location": "away",
+        "sample_size": 5,
+        "wins": 0,
+        "draws": 3,
+        "losses": 2,
+        "goals_for": 6,
+        "goals_against": 13,
+        "sufficient": true,
+        "source": "OpenLigaDB completed league matches"
+      },
+      "home_strength": {
+        "points_per_game": 1.85,
+        "matches": 47,
+        "metric": "league points per game; not a win probability",
+        "source": "OpenLigaDB completed matches"
+      },
+      "away_strength": {
+        "points_per_game": 1.36,
+        "matches": 47,
+        "metric": "league points per game; not a win probability",
+        "source": "OpenLigaDB completed matches"
+      }
+    },
+    {
+      "id": 83277,
+      "kickoff": "2026-12-19T17:30:00+03:00",
+      "league": "Bundesliga",
+      "league_id": "bl1",
+      "home_id": 95,
+      "away_id": 31,
+      "home": "FC Augsburg",
+      "away": "SC Paderborn 07",
+      "status": "Planlandı",
+      "source": "OpenLigaDB",
+      "home_form": {
+        "results": [
+          "M",
+          "G",
+          "G",
+          "G",
+          "M"
+        ],
+        "samples": 5,
+        "sufficient": true
+      },
+      "home_venue_form": {
+        "location": "home",
+        "sample_size": 5,
+        "wins": 2,
+        "draws": 2,
+        "losses": 1,
+        "goals_for": 9,
+        "goals_against": 6,
+        "sufficient": true,
+        "source": "OpenLigaDB completed league matches"
+      },
+      "away_form": {
+        "results": [
+          "M",
+          "M",
+          "G",
+          "M",
+          "B"
+        ],
+        "samples": 5,
+        "sufficient": true
+      },
+      "away_venue_form": {
+        "location": "away",
+        "sample_size": 5,
+        "wins": 0,
+        "draws": 2,
+        "losses": 3,
+        "goals_for": 2,
+        "goals_against": 10,
+        "sufficient": true,
+        "source": "OpenLigaDB completed league matches"
+      },
+      "home_strength": {
+        "points_per_game": 1.3,
+        "matches": 47,
+        "metric": "league points per game; not a win probability",
+        "source": "OpenLigaDB completed matches"
+      },
+      "away_strength": {
+        "points_per_game": 1.0,
+        "matches": 13,
+        "metric": "league points per game; not a win probability",
+        "source": "OpenLigaDB completed matches"
+      }
+    },
+    {
+      "id": 83278,
+      "kickoff": "2026-12-19T17:30:00+03:00",
+      "league": "Bundesliga",
+      "league_id": "bl1",
+      "home_id": 81,
+      "away_id": 65,
+      "home": "1. FSV Mainz 05",
+      "away": "1. FC Köln",
+      "status": "Planlandı",
+      "source": "OpenLigaDB",
+      "home_form": {
+        "results": [
+          "M",
+          "G",
+          "G",
+          "M",
+          "M"
+        ],
+        "samples": 5,
+        "sufficient": true
+      },
+      "home_venue_form": {
+        "location": "home",
+        "sample_size": 5,
+        "wins": 1,
+        "draws": 0,
+        "losses": 4,
+        "goals_for": 9,
+        "goals_against": 14,
+        "sufficient": true,
+        "source": "OpenLigaDB completed league matches"
+      },
+      "away_form": {
+        "results": [
+          "G",
+          "M",
+          "G",
+          "B",
+          "M"
+        ],
+        "samples": 5,
+        "sufficient": true
+      },
+      "away_venue_form": {
+        "location": "away",
+        "sample_size": 5,
+        "wins": 0,
+        "draws": 2,
+        "losses": 3,
+        "goals_for": 3,
+        "goals_against": 7,
+        "sufficient": true,
+        "source": "OpenLigaDB completed league matches"
+      },
+      "home_strength": {
+        "points_per_game": 1.19,
+        "matches": 47,
+        "metric": "league points per game; not a win probability",
+        "source": "OpenLigaDB completed matches"
+      },
+      "away_strength": {
+        "points_per_game": 1.02,
+        "matches": 47,
+        "metric": "league points per game; not a win probability",
+        "source": "OpenLigaDB completed matches"
+      }
+    },
+    {
+      "id": 83281,
+      "kickoff": "2026-12-19T17:30:00+03:00",
+      "league": "Bundesliga",
+      "league_id": "bl1",
+      "home_id": 198,
+      "away_id": 100,
+      "home": "SV 07 Elversberg",
+      "away": "Hamburger SV",
+      "status": "Planlandı",
+      "source": "OpenLigaDB",
+      "home_form": {
+        "results": [
+          "G",
+          "G",
+          "M",
+          "M",
+          "M"
+        ],
+        "samples": 5,
+        "sufficient": true
+      },
+      "home_venue_form": {
+        "location": "home",
+        "sample_size": 5,
+        "wins": 3,
+        "draws": 0,
+        "losses": 2,
+        "goals_for": 14,
+        "goals_against": 9,
+        "sufficient": true,
+        "source": "OpenLigaDB completed league matches"
+      },
+      "away_form": {
+        "results": [
+          "M",
+          "G",
+          "B",
+          "M",
+          "G"
+        ],
+        "samples": 5,
+        "sufficient": true
+      },
+      "away_venue_form": {
+        "location": "away",
+        "sample_size": 5,
+        "wins": 2,
+        "draws": 0,
+        "losses": 3,
+        "goals_for": 6,
+        "goals_against": 11,
+        "sufficient": true,
+        "source": "OpenLigaDB completed league matches"
+      },
+      "home_strength": {
+        "points_per_game": 1.46,
+        "matches": 13,
+        "metric": "league points per game; not a win probability",
+        "source": "OpenLigaDB completed matches"
+      },
+      "away_strength": {
+        "points_per_game": 1.15,
+        "matches": 47,
+        "metric": "league points per game; not a win probability",
+        "source": "OpenLigaDB completed matches"
+      }
+    },
+    {
+      "id": 84923,
+      "kickoff": "2026-12-19T18:30:00+03:00",
+      "league": "3. Liga",
+      "league_id": "bl3",
+      "home_id": 599,
+      "away_id": 171,
+      "home": "SV Meppen",
+      "away": "FC Ingolstadt 04",
+      "status": "Planlandı",
+      "source": "OpenLigaDB",
+      "home_form": {
+        "results": [
+          "M",
+          "M",
+          "B",
+          "M",
+          "G"
+        ],
+        "samples": 5,
+        "sufficient": true
+      },
+      "home_venue_form": {
+        "location": "home",
+        "sample_size": 5,
+        "wins": 2,
+        "draws": 2,
+        "losses": 1,
+        "goals_for": 8,
+        "goals_against": 4,
+        "sufficient": true,
+        "source": "OpenLigaDB completed league matches"
+      },
+      "away_form": {
+        "results": [
+          "G",
+          "M",
+          "B",
+          "M",
+          "G"
+        ],
+        "samples": 5,
+        "sufficient": true
+      },
+      "away_venue_form": {
+        "location": "away",
+        "sample_size": 5,
+        "wins": 1,
+        "draws": 1,
+        "losses": 3,
+        "goals_for": 5,
+        "goals_against": 11,
+        "sufficient": true,
+        "source": "OpenLigaDB completed league matches"
+      },
+      "home_strength": {
+        "points_per_game": 1.12,
+        "matches": 17,
+        "metric": "league points per game; not a win probability",
+        "source": "OpenLigaDB completed matches"
+      },
+      "away_strength": {
+        "points_per_game": 1.35,
+        "matches": 55,
+        "metric": "league points per game; not a win probability",
+        "source": "OpenLigaDB completed matches"
+      }
+    },
+    {
+      "id": 83274,
+      "kickoff": "2026-12-19T20:30:00+03:00",
+      "league": "Bundesliga",
+      "league_id": "bl1",
+      "home_id": 1635,
+      "away_id": 7,
+      "home": "RB Leipzig",
+      "away": "Borussia Dortmund",
+      "status": "Planlandı",
+      "source": "OpenLigaDB",
+      "home_form": {
+        "results": [
+          "M",
+          "M",
+          "B",
+          "G",
+          "G"
+        ],
+        "samples": 5,
+        "sufficient": true
+      },
+      "home_venue_form": {
+        "location": "home",
+        "sample_size": 5,
+        "wins": 4,
+        "draws": 0,
+        "losses": 1,
+        "goals_for": 21,
+        "goals_against": 5,
+        "sufficient": true,
+        "source": "OpenLigaDB completed league matches"
+      },
+      "away_form": {
+        "results": [
+          "G",
+          "G",
+          "M",
+          "G",
+          "G"
+        ],
+        "samples": 5,
+        "sufficient": true
+      },
+      "away_venue_form": {
+        "location": "away",
+        "sample_size": 5,
+        "wins": 3,
+        "draws": 2,
+        "losses": 0,
+        "goals_for": 5,
+        "goals_against": 2,
+        "sufficient": true,
+        "source": "OpenLigaDB completed league matches"
+      },
+      "home_strength": {
+        "points_per_game": 1.85,
+        "matches": 47,
+        "metric": "league points per game; not a win probability",
+        "source": "OpenLigaDB completed matches"
+      },
+      "away_strength": {
+        "points_per_game": 2.19,
+        "matches": 47,
+        "metric": "league points per game; not a win probability",
+        "source": "OpenLigaDB completed matches"
+      }
+    },
+    {
+      "id": 83762,
+      "kickoff": "2026-12-19T22:30:00+03:00",
+      "league": "2. Bundesliga",
+      "league_id": "bl2",
+      "home_id": 129,
+      "away_id": 78,
+      "home": "VfL Bochum",
+      "away": "1. FC Magdeburg",
+      "status": "Planlandı",
+      "source": "OpenLigaDB",
+      "home_form": {
+        "results": [
+          "G",
+          "G",
+          "G",
+          "M",
+          "G"
+        ],
+        "samples": 5,
+        "sufficient": true
+      },
+      "home_venue_form": {
+        "location": "home",
+        "sample_size": 5,
+        "wins": 3,
+        "draws": 1,
+        "losses": 1,
+        "goals_for": 10,
+        "goals_against": 6,
+        "sufficient": true,
+        "source": "OpenLigaDB completed league matches"
+      },
+      "away_form": {
+        "results": [
+          "B",
+          "G",
+          "G",
+          "G",
+          "G"
+        ],
+        "samples": 5,
+        "sufficient": true
+      },
+      "away_venue_form": {
+        "location": "away",
+        "sample_size": 5,
+        "wins": 2,
+        "draws": 2,
+        "losses": 1,
+        "goals_for": 7,
+        "goals_against": 5,
+        "sufficient": true,
+        "source": "OpenLigaDB completed league matches"
+      },
+      "home_strength": {
+        "points_per_game": 1.37,
+        "matches": 49,
+        "metric": "league points per game; not a win probability",
+        "source": "OpenLigaDB completed matches"
+      },
+      "away_strength": {
+        "points_per_game": 1.41,
+        "matches": 49,
         "metric": "league points per game; not a win probability",
         "source": "OpenLigaDB completed matches"
       }
