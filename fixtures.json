@@ -16,7 +16,7 @@
     "with_verified_injuries": 0,
     "with_independently_validated_predictions": 0
   },
-  "generated_at": "2026-12-19T13:42:50.611139+03:00",
+  "generated_at": "2026-12-19T18:52:16.681798+03:00",
   "source": "OpenLigaDB",
   "scope": "German leagues 1-3; no odds or model predictions",
   "matches": [
@@ -29,7 +29,7 @@
       "away_id": 83,
       "home": "VfL Wolfsburg",
       "away": "DSC Arminia Bielefeld",
-      "status": "Planlandı",
+      "status": "Tamamlandı",
       "source": "OpenLigaDB",
       "home_form": {
         "results": [
@@ -97,7 +97,7 @@
       "away_id": 54,
       "home": "FC St. Pauli",
       "away": "Hertha BSC",
-      "status": "Planlandı",
+      "status": "Tamamlandı",
       "source": "OpenLigaDB",
       "home_form": {
         "results": [
@@ -165,7 +165,7 @@
       "away_id": 177,
       "home": "Karlsruher SC",
       "away": "Dynamo Dresden",
-      "status": "Planlandı",
+      "status": "Tamamlandı",
       "source": "OpenLigaDB",
       "home_form": {
         "results": [
@@ -233,7 +233,7 @@
       "away_id": 174,
       "home": "TSG 1899 Hoffenheim II",
       "away": "SV Wehen Wiesbaden",
-      "status": "Planlandı",
+      "status": "Tamamlandı",
       "source": "OpenLigaDB",
       "home_form": {
         "results": [
@@ -301,7 +301,7 @@
       "away_id": 23,
       "home": "MSV Duisburg",
       "away": "Alemannia Aachen",
-      "status": "Planlandı",
+      "status": "Tamamlandı",
       "source": "OpenLigaDB",
       "home_form": {
         "results": [
@@ -369,7 +369,7 @@
       "away_id": 188,
       "home": "Hansa Rostock",
       "away": "Preußen Münster",
-      "status": "Planlandı",
+      "status": "Tamamlandı",
       "source": "OpenLigaDB",
       "home_form": {
         "results": [
