@@ -16,7 +16,7 @@
     "with_verified_injuries": 0,
     "with_independently_validated_predictions": 0
   },
-  "generated_at": "2026-12-19T18:52:16.681798+03:00",
+  "generated_at": "2026-12-19T23:14:09.045480+03:00",
   "source": "OpenLigaDB",
   "scope": "German leagues 1-3; no odds or model predictions",
   "matches": [
@@ -437,7 +437,7 @@
       "away_id": 1718,
       "home": "Jahn Regensburg",
       "away": "Fortuna Köln",
-      "status": "Planlandı",
+      "status": "Tamamlandı",
       "source": "OpenLigaDB",
       "home_form": {
         "results": [
@@ -505,7 +505,7 @@
       "away_id": 529,
       "home": "Würzburger Kickers",
       "away": "SG Sonnenhof Großaspach",
-      "status": "Planlandı",
+      "status": "Tamamlandı",
       "source": "OpenLigaDB",
       "home_form": {
         "results": [
@@ -573,7 +573,7 @@
       "away_id": 91,
       "home": "Bayer 04 Leverkusen",
       "away": "Eintracht Frankfurt",
-      "status": "Planlandı",
+      "status": "Tamamlandı",
       "source": "OpenLigaDB",
       "home_form": {
         "results": [
@@ -641,7 +641,7 @@
       "away_id": 31,
       "home": "FC Augsburg",
       "away": "SC Paderborn 07",
-      "status": "Planlandı",
+      "status": "Tamamlandı",
       "source": "OpenLigaDB",
       "home_form": {
         "results": [
@@ -709,7 +709,7 @@
       "away_id": 65,
       "home": "1. FSV Mainz 05",
       "away": "1. FC Köln",
-      "status": "Planlandı",
+      "status": "Tamamlandı",
       "source": "OpenLigaDB",
       "home_form": {
         "results": [
@@ -777,7 +777,7 @@
       "away_id": 100,
       "home": "SV 07 Elversberg",
       "away": "Hamburger SV",
-      "status": "Planlandı",
+      "status": "Tamamlandı",
       "source": "OpenLigaDB",
       "home_form": {
         "results": [
@@ -845,7 +845,7 @@
       "away_id": 171,
       "home": "SV Meppen",
       "away": "FC Ingolstadt 04",
-      "status": "Planlandı",
+      "status": "Tamamlandı",
       "source": "OpenLigaDB",
       "home_form": {
         "results": [
@@ -913,7 +913,7 @@
       "away_id": 7,
       "home": "RB Leipzig",
       "away": "Borussia Dortmund",
-      "status": "Planlandı",
+      "status": "Tamamlandı",
       "source": "OpenLigaDB",
       "home_form": {
         "results": [
