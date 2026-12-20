@@ -16,7 +16,7 @@
     "with_verified_injuries": 0,
     "with_independently_validated_predictions": 0
   },
-  "generated_at": "2026-12-20T13:46:02.521323+03:00",
+  "generated_at": "2026-12-20T19:06:05.450921+03:00",
   "source": "OpenLigaDB",
   "scope": "German leagues 1-3; no odds or model predictions",
   "matches": [
@@ -29,7 +29,7 @@
       "away_id": 74,
       "home": "1. FC Heidenheim 1846",
       "away": "Eintracht Braunschweig",
-      "status": "Planlandı",
+      "status": "Tamamlandı",
       "source": "OpenLigaDB",
       "home_form": {
         "results": [
@@ -97,7 +97,7 @@
       "away_id": 76,
       "home": "Hannover 96",
       "away": "1. FC Kaiserslautern",
-      "status": "Planlandı",
+      "status": "Tamamlandı",
       "source": "OpenLigaDB",
       "home_form": {
         "results": [
@@ -165,7 +165,7 @@
       "away_id": 115,
       "home": "SV Darmstadt 98",
       "away": "SpVgg Greuther Fürth",
-      "status": "Planlandı",
+      "status": "Tamamlandı",
       "source": "OpenLigaDB",
       "home_form": {
         "results": [
@@ -233,7 +233,7 @@
       "away_id": 417,
       "home": "VfB Stuttgart II",
       "away": "1. FC Saarbrücken",
-      "status": "Planlandı",
+      "status": "Tamamlandı",
       "source": "OpenLigaDB",
       "home_form": {
         "results": [
