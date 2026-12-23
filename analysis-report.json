@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "model_comparison": {
-    "paired_matches": 407,
-    "holdout_samples": 102,
-    "overall_brier_delta": -0.009887,
-    "holdout_brier_delta": -0.060059,
-    "improves_both_periods": true,
+    "paired_matches": 395,
+    "holdout_samples": 99,
+    "overall_brier_delta": -0.002161,
+    "holdout_brier_delta": null,
+    "improves_both_periods": null,
     "independently_validated": false
   },
-  "generated_at": "2026-12-23T17:48:40.686634+00:00",
+  "generated_at": "2026-12-23T21:53:32.625325+00:00",
   "source": "private opportunity_report, sanitized",
   "fixture_count": 0,
   "fixtures_with_verified_quotes": 0,
